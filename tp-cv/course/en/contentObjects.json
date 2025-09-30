@@ -1,0 +1,351 @@
+[
+  {
+    "_id": "CCP1",
+    "_type": "menu",
+    "_parentId": "68c16d722037ab291ef4a820",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "linkText": "View",
+    "createdBy": "68c0b3ad2037ab291ef4a804",
+    "updatedAt": "2025-09-10T15:43:07.266Z",
+    "createdAt": "2025-09-10T12:58:18.000Z",
+    "title": "CCP1 - Contribuer à l’efficacité commerciale d’une unité marchande dans un environnement omnicanal",
+    "displayTitle": "CCP1 - Contribuer à l’efficacité commerciale d’une unité marchande dans un environnement omnicanal",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "colorlabel-9",
+    "tags": [],
+    "subtitle": "",
+    "pageBody": "",
+    "_htmlClasses": "",
+    "_graphic": {
+      "alt": ""
+    },
+    "duration": "",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_requireCompletionOf": -1,
+    "menuSettings": {},
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {},
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center top"
+        },
+        "_minimumHeights": {
+          "_xlarge": 0,
+          "_large": 0,
+          "_medium": 0,
+          "_small": 0
+        }
+      }
+    },
+    "_sortOrder": 1,
+    "_friendlyId": "CCP1",
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_resources": {
+      "_isEnabled": true
+    }
+  },
+  {
+    "_id": "CP1",
+    "_type": "menu",
+    "_parentId": "CCP1",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "linkText": "View",
+    "createdBy": "68c0b3ad2037ab291ef4a804",
+    "updatedAt": "2025-09-10T15:42:47.303Z",
+    "createdAt": "2025-09-10T12:59:24.000Z",
+    "title": "CP1 - Assurer une veille professionnelle et commerciale",
+    "displayTitle": "CP1 - Assurer une veille professionnelle et commerciale",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "subtitle": "",
+    "pageBody": "",
+    "_htmlClasses": "",
+    "_graphic": {
+      "alt": ""
+    },
+    "duration": "",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_requireCompletionOf": -1,
+    "menuSettings": {},
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {},
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center top"
+        },
+        "_minimumHeights": {
+          "_xlarge": 0,
+          "_large": 0,
+          "_medium": 0,
+          "_small": 0
+        }
+      }
+    },
+    "_sortOrder": 1,
+    "_friendlyId": "CP1",
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_resources": {
+      "_isEnabled": true
+    }
+  },
+  {
+    "_id": "S001",
+    "_type": "page",
+    "_parentId": "CP1",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "linkText": "View",
+    "createdBy": "68c0b3ad2037ab291ef4a804",
+    "updatedAt": "2025-09-10T15:42:47.305Z",
+    "createdAt": "2025-09-10T12:59:49.000Z",
+    "title": "S001 - Organiser une veille efficace : objectifs, outils numériques et méthodes de recherche",
+    "displayTitle": "S001 - Organiser une veille efficace : objectifs, outils numériques et méthodes de recherche",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "subtitle": "",
+    "pageBody": "",
+    "_htmlClasses": "",
+    "_graphic": {
+      "alt": ""
+    },
+    "duration": "",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_requireCompletionOf": -1,
+    "menuSettings": {},
+    "_vanilla": {
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {},
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center top"
+        },
+        "_minimumHeights": {
+          "_xlarge": 0,
+          "_large": 0,
+          "_medium": 0,
+          "_small": 0
+        }
+      }
+    },
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_sortOrder": 1,
+    "_friendlyId": "S001",
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_resources": {
+      "_isEnabled": true
+    }
+  },
+  {
+    "_id": "68c8209c2037ab291ef4aa88",
+    "_type": "page",
+    "_parentId": "CP1",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "linkText": "View",
+    "createdBy": "68c0b2fa6ebabea30dfa3350",
+    "updatedAt": "2025-09-15T14:20:31.078Z",
+    "createdAt": "2025-09-15T14:20:12.000Z",
+    "title": "S002 - Foo bar baz",
+    "displayTitle": "S002 - Foo bar baz",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "subtitle": "",
+    "pageBody": "",
+    "_htmlClasses": "",
+    "_graphic": {
+      "alt": ""
+    },
+    "duration": "",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_requireCompletionOf": -1,
+    "menuSettings": {},
+    "_resources": {
+      "_isEnabled": true,
+      "_resourcesItems": []
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {},
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center top"
+        },
+        "_minimumHeights": {
+          "_xlarge": 0,
+          "_large": 0,
+          "_medium": 0,
+          "_small": 0
+        }
+      }
+    },
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_sortOrder": 2,
+    "_friendlyId": ""
+  }
+]

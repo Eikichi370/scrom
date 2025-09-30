@@ -1,0 +1,515 @@
+[
+  {
+    "_id": "68c176842037ab291ef4a8b2",
+    "_type": "block",
+    "_parentId": "68c176452037ab291ef4a8ab",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68c0b3ad2037ab291ef4a804",
+    "updatedAt": "2025-09-25T16:36:31.595Z",
+    "createdAt": "2025-09-10T13:00:52.000Z",
+    "_trackingId": 6,
+    "title": "",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 1,
+    "_friendlyId": "",
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_assessment": {
+      "_quizBankID": 1
+    }
+  },
+  {
+    "_id": "68c177bf2037ab291ef4a8f3",
+    "_type": "block",
+    "_parentId": "68c176452037ab291ef4a8ab",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68c0b3ad2037ab291ef4a804",
+    "updatedAt": "2025-09-10T15:42:47.304Z",
+    "createdAt": "2025-09-10T13:06:07.000Z",
+    "_trackingId": 7,
+    "title": "",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 2,
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_assessment": {
+      "_quizBankID": 1
+    },
+    "_friendlyId": ""
+  },
+  {
+    "_id": "68c177e92037ab291ef4a8f7",
+    "_type": "block",
+    "_parentId": "68c176452037ab291ef4a8ab",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68c0b3ad2037ab291ef4a804",
+    "updatedAt": "2025-09-10T15:42:47.303Z",
+    "createdAt": "2025-09-10T13:06:49.000Z",
+    "_trackingId": 8,
+    "title": "",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 3,
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_assessment": {
+      "_quizBankID": 1
+    },
+    "_friendlyId": ""
+  },
+  {
+    "_id": "68c92c322037ab291ef4aad8",
+    "_type": "block",
+    "_parentId": "68c92c322037ab291ef4aad6",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68c0b2fa6ebabea30dfa3350",
+    "updatedAt": "2025-09-16T09:21:54.262Z",
+    "createdAt": "2025-09-16T09:21:54.000Z",
+    "_trackingId": 9,
+    "title": "Untitled",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_assessment": {
+      "_quizBankID": 1
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 1
+  },
+  {
+    "_id": "68c92c402037ab291ef4aada",
+    "_type": "block",
+    "_parentId": "68c92c322037ab291ef4aad6",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68c0b2fa6ebabea30dfa3350",
+    "updatedAt": "2025-09-16T09:22:08.412Z",
+    "createdAt": "2025-09-16T09:22:08.000Z",
+    "_trackingId": 10,
+    "title": "Untitled",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_assessment": {
+      "_quizBankID": 1
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 2
+  },
+  {
+    "_id": "68c951652037ab291ef4aaed",
+    "_type": "block",
+    "_parentId": "68c92c322037ab291ef4aad6",
+    "_courseId": "68c16d722037ab291ef4a820",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68c0b2fa6ebabea30dfa3350",
+    "updatedAt": "2025-09-16T12:00:37.307Z",
+    "createdAt": "2025-09-16T12:00:37.000Z",
+    "_trackingId": 11,
+    "title": "Untitled",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_assessment": {
+      "_quizBankID": 1
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 3
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "tp-cv-server",
+  "version": "1.0.0",
+  "description": "Serveur TP-CV avec support SCORM et iframe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "keywords": ["scorm", "tp-cv", "iframe"],
+  "author": "Youss",
+  "license": "MIT"
+}
