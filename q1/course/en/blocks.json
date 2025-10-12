@@ -1,0 +1,238 @@
+[
+  {
+    "_id": "bloc-intro",
+    "_type": "block",
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "title": "Block title",
+    "_parentId": "article-evaluation",
+    "_courseId": "q1",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T08:51:11.000Z",
+    "_trackingId": 1,
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "layoutOptions": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 1,
+    "_friendlyId": "bloc-intro",
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "bloc-question-1",
+    "_type": "block",
+    "_parentId": "article-evaluation",
+    "_courseId": "q1",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T08:56:27.000Z",
+    "_trackingId": 2,
+    "title": "Quesion 1",
+    "displayTitle": "Quesion 1",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 2,
+    "_friendlyId": "bloc-question-1",
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "bloc-question-2",
+    "_type": "block",
+    "_parentId": "article-evaluation",
+    "_courseId": "q1",
+    "layoutOptions": [
+      {
+        "type": "left",
+        "name": "app.layoutleft",
+        "pasteZoneRenderOrder": 2
+      },
+      {
+        "type": "full",
+        "name": "app.layoutfull",
+        "pasteZoneRenderOrder": 1
+      },
+      {
+        "type": "right",
+        "name": "app.layoutright",
+        "pasteZoneRenderOrder": 3
+      }
+    ],
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T08:56:35.000Z",
+    "_trackingId": 3,
+    "title": "Question 2",
+    "displayTitle": "Question 2",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_minimumHeights": {
+        "_xlarge": 0,
+        "_large": 0,
+        "_medium": 0,
+        "_small": 0
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_isDividerBlock": false,
+      "_paddingTop": "standard",
+      "_paddingBottom": "standard",
+      "_componentVerticalAlignment": "top",
+      "_componentHorizontalAlignment": "left"
+    },
+    "_sortOrder": 3,
+    "_friendlyId": "bloc-question-2",
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  }
+]

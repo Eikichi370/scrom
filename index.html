@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 Adapt - Export des Données SCORM</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h1 {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .header .subtitle {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+        }
+
+        .container {
+            flex: 1;
+            padding: 2rem;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .main-content {
+            flex: 1;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .sidebar {
+            width: 320px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 1.5rem;
+            height: fit-content;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar h3 {
+            color: #1f2937;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .progress-item {
+            background: #f8fafc;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 0.75rem;
+            border-left: 4px solid #e5e7eb;
+        }
+
+        .progress-item.completed {
+            border-left-color: #10b981;
+        }
+
+        .progress-title {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.25rem;
+        }
+
+        .progress-details {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .iframe-container {
+            width: 100%;
+            height: 550px;
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .controls {
+            background: #f8fafc;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.875rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background: #2563eb;
+        }
+
+        .btn.export {
+            background: #059669;
+        }
+
+        .btn.export:hover {
+            background: #047857;
+        }
+
+        .btn.secondary {
+            background: #6b7280;
+        }
+
+        .btn.secondary:hover {
+            background: #4b5563;
+        }
+
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 120px;
+            color: #6b7280;
+        }
+
+        .spinner {
+            border: 3px solid #f3f4f6;
+            border-top: 3px solid #3b82f6;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin-right: 1rem;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .log-container {
+            max-height: 180px;
+            overflow-y: auto;
+            background: #1f2937;
+            color: #d1d5db;
+            padding: 1rem;
+            border-radius: 6px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .log-entry {
+            margin-bottom: 0.25rem;
+            padding: 0.25rem;
+            border-radius: 4px;
+        }
+
+        .log-entry.info {
+            background: rgba(59, 130, 246, 0.1);
+        }
+
+        .log-entry.success {
+            background: rgba(16, 185, 129, 0.1);
+        }
+
+        .log-entry.error {
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>Q1 Adapt - Export des Données SCORM</h1>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+
+            <h3>Avancement Cours</h3>
+            <div id="progress-list">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <span>En attente...</span>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 1.5rem;">Journal d'Activité</h3>
+            <div class="log-container" id="log-container">
+                <div class="log-entry info">
+                    [INFO] Application démarrée - Attente chargement iframe...
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="controls">
+                <button class="btn export" onclick="exportSCORMData()">📦 Exporter Données</button>
+                <button class="btn" onclick="getAllSCORMData()">📊 Voir Données</button>
+                <button class="btn" onclick="forceSyncData()">🔄 Sync BDD</button>
+                <button class="btn secondary" onclick="reloadIframe()">🔄 Recharger</button>
+                <button class="btn secondary" onclick="clearSCORMData()" style="background: #dc2626;">🗑️ Reset</button>
+                <span style="margin-left: auto; color: #6b7280; font-size: 0.875rem;">
+                    💾 Persistance BDD + Local | 🔄 Auto-sync
+                </span>
+            </div>
+            
+            <iframe 
+                id="lms-iframe"
+                src="http://localhost:8000/" 
+                class="iframe-container"
+                allow="fullscreen"
+                sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-top-navigation"
+                loading="lazy"
+                onload="handleIframeLoad()"
+                onerror="handleIframeError()">
+                <p>Votre navigateur ne supporte pas les iframes. Veuillez ouvrir <a href="http://localhost:8000/" target="_blank">http://localhost:8000/</a> directement.</p>
+            </iframe>
+        </div>
+    </div>
+
+    <!-- Script de debug (À CHARGER EN PREMIER) -->
+    <script src="js/main_debug.js"></script>
+    
+    <!-- Script principal -->
+    <script src="js/main.js"></script>
+</body>
+</html>

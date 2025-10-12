@@ -1,0 +1,19 @@
+{
+  "name": "q1-scorm-server",
+  "version": "1.0.0",
+  "description": "Serveur Q1 Adapt avec persistance SCORM avancée optimisée",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.7"
+  },
+  "keywords": ["scorm", "adapt", "q1", "persistance"],
+  "author": "Youss",
+  "license": "MIT"
+}

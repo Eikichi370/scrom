@@ -1,0 +1,276 @@
+[
+  {
+    "_id": "68eb6c00f2715fc8ba8bb4e7",
+    "_type": "component",
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "_component": "text",
+    "_layout": "full",
+    "title": "Text component title",
+    "body": " The humble text component can often be the best choice for imparting information, particularly when used in conjunction with complimentary graphics.",
+    "_parentId": "bloc-intro",
+    "_courseId": "q1",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T08:51:12.000Z",
+    "displayTitle": "Untitled",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_isResetOnRevisit": "false",
+    "properties": {},
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "_supportedLayout": "both",
+    "_sortOrder": 1,
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "mcq-algerie",
+    "_type": "component",
+    "_friendlyId": "mcq-algerie",
+    "_parentId": "bloc-question-1",
+    "_courseId": "q1",
+    "title": "Capital",
+    "displayTitle": "Capital",
+    "body": "<p>Capital de l'Algerie</p>",
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "tags": [],
+    "_component": "mcq",
+    "_layout": "full",
+    "_isResetOnRevisit": "false",
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Paris",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 1
+      },
+      {
+        "text": "Alger",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "correct": "",
+      "_incorrect": {
+        "final": "",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    },
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T09:01:25.000Z",
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "properties": {},
+    "_supportedLayout": "half-width",
+    "_sortOrder": 1,
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "mcq-ministre",
+    "_type": "component",
+    "_friendlyId": "mcq-ministre",
+    "_parentId": "bloc-question-2",
+    "_courseId": "q1",
+    "title": "Politique",
+    "displayTitle": "Politique",
+    "body": "<p>Qui est le dernier premier ministre de Macron</p>",
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "tags": [],
+    "_component": "mcq",
+    "_layout": "full",
+    "_isResetOnRevisit": "false",
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Bayrou",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Lecornu",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 1
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "correct": "",
+      "_incorrect": {
+        "final": "",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    },
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T09:03:21.000Z",
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "properties": {},
+    "_supportedLayout": "half-width",
+    "_sortOrder": 1,
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    }
+  }
+]

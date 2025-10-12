@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "article-evaluation",
+    "_type": "article",
+    "createdBy": "68de931be8e9494b54ca2ad2",
+    "title": "Question d'evaluation",
+    "_parentId": "article-qcm-1",
+    "_courseId": "q1",
+    "updatedAt": "2025-10-12T09:22:46.101Z",
+    "createdAt": "2025-10-12T08:51:11.000Z",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_extensions": {},
+    "themeSettings": {},
+    "_colorLabel": "",
+    "tags": [],
+    "_requireCompletionOf": -1,
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {},
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      }
+    },
+    "_sortOrder": 1,
+    "_friendlyId": "article-evaluation",
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  }
+]
